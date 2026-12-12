@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">دواك</string>
+    <string name="search_hint">ابحث على دواء...</string>
+    <string name="scanner_title">سكانر الباركود</string>
+    <string name="safety_check">التحقق الذكي من السلامة</string>
+</resources>
